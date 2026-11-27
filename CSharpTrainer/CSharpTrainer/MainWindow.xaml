@@ -1,0 +1,7 @@
+<Window x:Class="CSharpTrainer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Тренажёр по основам C#" Height="720" Width="1120" MinHeight="620" MinWidth="900"
+        WindowStartupLocation="CenterScreen" Background="#F3F5F9" FontFamily="Segoe UI">
+    <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden" Margin="24"/>
+</Window>

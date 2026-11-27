@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page x:Class="CSharpTrainer.Pages.LevelsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{DynamicResource Fon}">
+  <Page.Resources>
+    <Style x:Key="LevelCard" TargetType="Button" BasedOn="{StaticResource StandardButton}">
+      <Setter Property="Margin" Value="0,0,12,12" />
+      <Setter Property="Padding" Value="12" />
+      <Setter Property="Height" Value="104" />
+      <Setter Property="Background" Value="{DynamicResource Panel}" />
+      <Setter Property="Foreground" Value="{DynamicResource Zagolovki}" />
+      <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
+  </Page.Resources>
+  <Grid>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+    <Border Padding="18" CornerRadius="14" Background="{DynamicResource Panel}" Style="{StaticResource BorderWithMargin}">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Style="{StaticResource StackPanelBackground}">
+          <Button Content="Задания" Click="Tasks_Click" Style="{StaticResource StandardButton}" />
+          <Button Content="Профиль" Click="Profile_Click" Style="{StaticResource StandardButton}" />
+          <Button Content="Выйти" Click="Logout_Click" Style="{StaticResource StandardButton}" />
+        </StackPanel>
+        <TextBlock x:Name="WelcomeText" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" />
+      </DockPanel>
+    </Border>
+    <ScrollViewer Grid.Row="1" Margin="0,22,0,0">
+      <StackPanel>
+        <TextBlock Text="Продолжай обучение" FontSize="26" FontWeight="Bold" />
+        <TextBlock Text="Выбери тему и пройди следующий уровень"
+                   Margin="0,5,0,20"
+                   Style="{StaticResource TextBlockWithMargin}" />
+        <UniformGrid Columns="4" Margin="0,10,0,0">
+          <Button Tag="Первый шаг" Click="Level_Click" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="1 · Основы" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Первый шаг" Margin="0,4,0,2" />
+              <TextBlock Text="★★★" />
+            </StackPanel>
+          </Button>
+          <Button Tag="Переменные" Click="Level_Click" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="2 · Переменные" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Переменные" Margin="0,4,0,2" />
+              <TextBlock Text="★★☆" />
+            </StackPanel>
+          </Button>
+          <Button Tag="Типы данных" Click="Level_Click" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="3 · Типы данных" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Типы данных" Margin="0,4,0,2" />
+              <TextBlock Text="★☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="4 · Операции" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Арифметика и выражения" Margin="0,4,0,2" TextWrapping="Wrap" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="5 · Условие if" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Проверка условий" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="6 · Ветвление else" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Выбор действия" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="7 · Логические операторы" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Составные условия" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="8 · Вложенные условия" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Несколько проверок" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="9 · Цикл for" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Повторение команд" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="10 · Цикл while" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Повтор до условия" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="11 · Вложенные циклы" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Цикл внутри цикла" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+          <Button IsEnabled="False" Style="{StaticResource LevelCard}">
+            <StackPanel>
+              <TextBlock Text="12 · Итоговый уровень" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="Проверь свои знания" Margin="0,4,0,2" />
+              <TextBlock Text="☆☆☆" />
+            </StackPanel>
+          </Button>
+        </UniformGrid>
+      </StackPanel>
+    </ScrollViewer>
+  </Grid>
+</Page>
+
