@@ -15,7 +15,7 @@ namespace CSharpTrainer.Pages
         public LessonPage(string levelName)
         {
             InitializeComponent();
-            LessonTitle.Text = "Уровень · " + levelName;
+            LessonTitle.Text = "Уровень - " + levelName;
             if (levelName.Contains("Цикл"))
             {
                 TheoryText.Text = "Цикл for повторяет блок команд заданное число раз. Измени пример, чтобы робот прошёл сцену.";
@@ -51,7 +51,7 @@ namespace CSharpTrainer.Pages
 
             RunButton.IsEnabled = false;
             ResetButton.IsEnabled = false;
-            DiagnosticText.Text = "Робот на старте. Выполнение начнётся через секунду…";
+            DiagnosticText.Text = "Робот на старте. Выполнение начнётся через полсекунды…";
             DiagnosticText.Foreground = Brushes.SlateGray;
             await Task.Delay(500);
             for (int step = 0; step < totalMoves; step++)

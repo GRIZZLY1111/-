@@ -11,7 +11,7 @@ namespace CSharpTrainer.Pages
         {
             InitializeComponent();
             this.playerName = playerName;
-            WelcomeText.Text = $"{playerName} · Очки: 640 · Ур. 2";
+            WelcomeText.Text = $"{playerName}  Очки: 640  Ур. 2";
         }
 
         private void Level_Click(object sender, RoutedEventArgs e)

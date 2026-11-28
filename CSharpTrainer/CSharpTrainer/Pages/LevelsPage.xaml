@@ -38,84 +38,84 @@
         <UniformGrid Columns="4" Margin="0,10,0,0">
           <Button Tag="Первый шаг" Click="Level_Click" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="1 · Основы" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="1 - Основы" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Первый шаг" Margin="0,4,0,2" />
               <TextBlock Text="★★★" />
             </StackPanel>
           </Button>
           <Button Tag="Переменные" Click="Level_Click" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="2 · Переменные" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="2 - Переменные" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Переменные" Margin="0,4,0,2" />
               <TextBlock Text="★★☆" />
             </StackPanel>
           </Button>
           <Button Tag="Типы данных" Click="Level_Click" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="3 · Типы данных" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="3 - Типы данных" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Типы данных" Margin="0,4,0,2" />
               <TextBlock Text="★☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="4 · Операции" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="4 - Операции" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Арифметика и выражения" Margin="0,4,0,2" TextWrapping="Wrap" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="5 · Условие if" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="5 - Условие if" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Проверка условий" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="6 · Ветвление else" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="6 - Ветвление else" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Выбор действия" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="7 · Логические операторы" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="7 - Логические операторы" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Составные условия" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="8 · Вложенные условия" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="8 - Вложенные условия" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Несколько проверок" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="9 · Цикл for" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="9 - Цикл for" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Повторение команд" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="10 · Цикл while" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="10 - Цикл while" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Повтор до условия" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="11 · Вложенные циклы" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="11 - Вложенные циклы" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Цикл внутри цикла" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>
           </Button>
           <Button IsEnabled="False" Style="{StaticResource LevelCard}">
             <StackPanel>
-              <TextBlock Text="12 · Итоговый уровень" FontSize="17" FontWeight="Bold" />
+              <TextBlock Text="12 - Итоговый уровень" FontSize="17" FontWeight="Bold" />
               <TextBlock Text="Проверь свои знания" Margin="0,4,0,2" />
               <TextBlock Text="☆☆☆" />
             </StackPanel>

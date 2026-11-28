@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharpTrainer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6098aac6b6c38836d599414868960f570a4b49b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharpTrainer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharpTrainer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

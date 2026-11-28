@@ -9,7 +9,7 @@
       <RowDefinition Height="*" />
     </Grid.RowDefinitions>
     <DockPanel Margin="0,0,0,18">
-      <Button Content="← К уровням"
+      <Button Content="К уровням"
               Click="Back_Click"
               Style="{StaticResource StandardButton}"
               Padding="14,8"
@@ -18,7 +18,7 @@
               VerticalContentAlignment="Center" />
       <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
         <Button x:Name="RunButton"
-                Content="▶ Запустить"
+                Content="Запустить"
                 Click="Run_Click"
                 Style="{StaticResource StandardButton}"
                 Padding="16,8"
