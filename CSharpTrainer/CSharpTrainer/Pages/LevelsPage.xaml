@@ -22,7 +22,7 @@
     <Border Padding="18" CornerRadius="14" Background="{DynamicResource Panel}" Style="{StaticResource BorderWithMargin}">
       <DockPanel>
         <StackPanel DockPanel.Dock="Right" Style="{StaticResource StackPanelBackground}">
-          <Button Content="Задания" Click="Tasks_Click" Style="{StaticResource StandardButton}" />
+          <Button Content="Достижения" Click="Tasks_Click" Style="{StaticResource StandardButton}" />
           <Button Content="Профиль" Click="Profile_Click" Style="{StaticResource StandardButton}" />
           <Button Content="Выйти" Click="Logout_Click" Style="{StaticResource StandardButton}" />
         </StackPanel>

@@ -15,10 +15,7 @@ namespace CSharpTrainer.Pages
             {
                 new { Number = 1, Name = "Цикл for", Type = "Исполнитель", Stars = "★★☆", Status = "пройден" },
                 new { Number = 2, Name = "Порядок строк", Type = "Расставить", Stars = "★★★", Status = "пройден" },
-                new { Number = 3, Name = "Цикл while", Type = "Исполнитель", Stars = "☆☆☆", Status = "открыт" },
-                new { Number = 4, Name = "Вложенные циклы", Type = "Выбрать вариант", Stars = "—", Status = "закрыт" },
-                new { Number = 5, Name = "Итоговый уровень", Type = "Исполнитель", Stars = "—", Status = "закрыт" }
-            };
+                new { Number = 3, Name = "Цикл while", Type = "Исполнитель", Stars = "☆☆☆", Status = "открыт" }            };
         }
 
         private void Back_Click(object sender, RoutedEventArgs e)

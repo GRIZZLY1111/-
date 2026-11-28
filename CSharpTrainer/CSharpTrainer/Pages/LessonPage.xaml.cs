@@ -118,7 +118,7 @@ namespace CSharpTrainer.Pages
             Canvas.SetLeft(goal, 15 + 5 * cell + 10);
             Canvas.SetTop(goal, 8 + cell + 10);
             Scene.Children.Add(goal);
-            Ellipse robot = new Ellipse();
+            Rectangle robot = new Rectangle();
             robot.Width = 26;
             robot.Height = 26;
             robot.Fill = new SolidColorBrush(Color.FromRgb(82, 101, 232));
