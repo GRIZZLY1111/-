@@ -14,32 +14,31 @@
             Background="{DynamicResource Panel}"
             Style="{StaticResource BorderWithMargin}">
       <StackPanel>
-        <TextBlock Text="CODE CAMP" FontWeight="Bold" />
+        <TextBlock Text="Training Shark#" FontWeight="Bold" />
         <TextBlock Text="Тренажёр по основам C#" FontSize="27" FontWeight="Bold" Margin="0,10,0,8" />
         <TextBlock Text="Учись программировать шаг за шагом"
                    Margin="0,0,0,26"
-                   Style="{StaticResource TextBlockWithMargin}" />
+                   Style="{DynamicResource TextBlockWithMargin}" />
         <TextBlock Text="Логин" />
         <TextBox x:Name="LoginInput"
-                 Height="40"
-                 Width="330"
-                 HorizontalAlignment="Left"
-                 Style="{StaticResource TextBoxWithMargin}"
+                 Height="30"
+                 VerticalAlignment="Center"
+                 Width="340"
+                 Style="{DynamicResource TextBoxWithMargin}"
                  Margin="0,6,0,16"
                  Text="Игрок"
-                 Background="{DynamicResource Vvod}" />
+                 Background="{DynamicResource Vvod}" TextChanged="LoginInput_TextChanged" />
         <TextBlock Text="Пароль" />
-        <PasswordBox Height="40"
-                     Width="330"
-                     HorizontalAlignment="Left"
-                     Style="{StaticResource PasswordBoxWithMargin}"
-                     Margin="0,6,0,20" />
+        <PasswordBox Height="30"
+                     Width="340"
+                     Style="{DynamicResource PasswordBoxWithMargin}"
+                     Margin="0,6,0,20"/>
         <Button Content="Войти"
                 Click="Login_Click"
                 Height="44"
                 Margin="0,4,0,4"
                 HorizontalAlignment="Stretch"
-                Style="{StaticResource StandardButton}" />
+                Style="{DynamicResource StandardButton}" />
         <Button Content="Регистрация"
                 Click="Register_Click"
                 Margin="0,8,0,4"

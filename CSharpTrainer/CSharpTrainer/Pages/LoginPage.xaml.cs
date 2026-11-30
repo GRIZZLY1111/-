@@ -24,5 +24,10 @@ namespace CSharpTrainer.Pages
         {
             LoginMessage.Text = "Регистрация будет добавлена в полной версии.";
         }
+
+        private void LoginInput_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
+        }
     }
 }

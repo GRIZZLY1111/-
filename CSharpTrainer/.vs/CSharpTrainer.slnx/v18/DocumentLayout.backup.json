@@ -7,20 +7,8 @@
       "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\lessonpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\lessonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\lessonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\taskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\taskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\levelspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\levelspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\taskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -31,16 +19,12 @@
       "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\levelspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\levelspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\lessonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\lessonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -49,6 +33,22 @@
     {
       "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\levelspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\levelspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\pages\\levelspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\pages\\levelspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|solutionrelative:csharptrainer\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A473121B-A09B-1161-3F69-BB6143104B10}|CSharpTrainer\\CSharpTrainer.csproj|c:\\users\\admin\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\csharptrainer\\csharptrainer\\csharptrainer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -66,7 +66,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\App.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\App.xaml",
@@ -79,13 +79,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "TasksPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\TasksPage.xaml.cs",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\TasksPage.xaml.cs",
               "ToolTip": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\TasksPage.xaml.cs",
               "RelativeToolTip": "CSharpTrainer\\Pages\\TasksPage.xaml.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBEAAABvAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAA5wCIAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T04:46:43.684Z",
               "EditorCaption": "",
@@ -93,7 +93,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 6,
               "Title": "ProfilePage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\ProfilePage.xaml.cs",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\ProfilePage.xaml.cs",
@@ -102,24 +102,26 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T04:46:30.167Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "LoginPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LoginPage.xaml.cs",
-              "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LoginPage.xaml.cs",
-              "ToolTip": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LoginPage.xaml.cs",
-              "RelativeToolTip": "CSharpTrainer\\Pages\\LoginPage.xaml.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T04:46:25.857Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "CSharpTrainer\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:46:25.857Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "LevelsPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LevelsPage.xaml.cs",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LevelsPage.xaml.cs",
@@ -132,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "TasksPage.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\TasksPage.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\TasksPage.xaml",
@@ -145,7 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "ProfilePage.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\ProfilePage.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\ProfilePage.xaml",
@@ -153,12 +155,11 @@
               "RelativeToolTip": "CSharpTrainer\\Pages\\ProfilePage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-26T18:53:24.253Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 5,
               "Title": "LoginPage.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LoginPage.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LoginPage.xaml",
@@ -166,11 +167,12 @@
               "RelativeToolTip": "CSharpTrainer\\Pages\\LoginPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-26T18:52:56.747Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "LevelsPage.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LevelsPage.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LevelsPage.xaml",
@@ -178,7 +180,6 @@
               "RelativeToolTip": "CSharpTrainer\\Pages\\LevelsPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-26T18:52:11.661Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -189,7 +190,7 @@
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LessonPage.xaml.cs",
               "ToolTip": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LessonPage.xaml.cs",
               "RelativeToolTip": "CSharpTrainer\\Pages\\LessonPage.xaml.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAA8wHgAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswBUAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T18:18:01.774Z",
               "EditorCaption": "",
@@ -197,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "LessonPage.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Pages\\LessonPage.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\Pages\\LessonPage.xaml",
@@ -210,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "Button.xaml",
               "DocumentMoniker": "C:\\Users\\admin\\Desktop\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\CSharpTrainer\\CSharpTrainer\\CSharpTrainer\\Styles\\UI\\Button.xaml",
               "RelativeDocumentMoniker": "CSharpTrainer\\Styles\\UI\\Button.xaml",

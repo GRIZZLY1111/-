@@ -18,8 +18,8 @@ namespace CSharpTrainer.Pages
             LessonTitle.Text = "Уровень - " + levelName;
             if (levelName.Contains("Цикл"))
             {
-                TheoryText.Text = "Цикл for повторяет блок команд заданное число раз. Измени пример, чтобы робот прошёл сцену.";
-                CodeEditor.Text = "for (int i = 0; i < 4; i++)\n{\n    robot.Move();\n}";
+                TheoryText.Text = "Команда robot.Move(); перемещает робота на одну клетку вперёд.";
+                CodeEditor.Text = "robot.Move();";
             }
             else
             {
